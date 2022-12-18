@@ -1,3 +1,5 @@
+[Link to download as README.md](https://github.com/kagc/API-project/files/10254915/README.md)
+
 AirBnB Clone
 
 API Documentation
