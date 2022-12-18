@@ -1,1 +1,55 @@
-![image](https://user-images.githubusercontent.com/107439068/206786589-321c64cd-33a3-4af7-85fb-a54c3a7a43a6.png)
+```js
+store = {
+    session: {
+        user: {
+            userData
+        }
+    },
+    spots: {
+        allSpots: {
+            [spotId]: {
+                spotData
+                }
+        },
+        singleSpot: {
+            spotData,
+            SpotImage: [imagesData],
+            Owner: {
+                ownerData
+            }
+        },
+        userSpots: {
+            [spotId]: {
+                spotData
+            }
+        }
+    },
+    reviews: {
+        allReviews: {
+            [reviewId]: {
+                reviewData,
+                User: {
+                    userData
+                },
+                ReviewImages: [{
+                    imagesData
+                }]
+            }
+        },
+        userReviews: {
+            [reviewId]: {
+                reviewData,
+                User: {
+                    userData
+                },
+                Spot: {
+                    spotData
+                },
+                ReviewImages: [{
+                    imagesData
+                }]
+            }
+        }
+    }
+}
+```
